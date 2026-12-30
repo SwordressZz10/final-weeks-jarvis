@@ -1,0 +1,4 @@
+interface:
+  display_name: "FINAL WEEK'S JARVIS · 期末陪练"
+  short_description: "整理课件到云盘，按讲读取作业和公式表，用图解、原题和变式带你练习"
+  default_prompt: "用 $final-weeks-jarvis 带我逐讲复习，先看看我有哪些资料，再引导我补齐缺的文件。"
